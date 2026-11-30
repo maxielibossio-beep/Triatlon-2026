@@ -18,7 +18,7 @@ Documentación técnica y de desarrollo del robot Ares-01.
 
 ## Entorno de desarrollo
 - **IDE:** Arduino IDE
-- **Placa:** Starware ESP32 WROOM-32 (38 pines, Type-C, CP2102)
+- **Placa:** ESP32 WROOM-32 (38 pines, Type-C, CP2102)
 - **Librerías:** Ver carpeta `Librerias/`
 
 ## Reproducción
